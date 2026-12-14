@@ -1,5 +1,13 @@
 # Revenue Leak Detector
 
+## Published time calculator
+
+Time the comparison of one billed line with the agreed quantity. The example uses an editable time reduction of 12%. Measure real results in a pilot. The capabilities described under the project concept below are outside the scope of this calculator.
+
+[English](https://ziontechgroup.com/revenue-leak-detector/) · [Português](https://ziontechgroup.com/zion-app-network/lab/pt/revenue-leak-detector.html) · [Español](https://ziontechgroup.com/zion-app-network/lab/es/revenue-leak-detector.html) · [Français](https://ziontechgroup.com/zion-app-network/lab/fr/revenue-leak-detector.html) · [Deutsch](https://ziontechgroup.com/zion-app-network/lab/de/revenue-leak-detector.html) · [Directory](https://ziontechgroup.com/zion-app-network/projects-en.html#p-revenue-leak-detector)
+
+## Project concept
+
 **Revenue Leak Detector** finds and stops revenue leakage across billing, contracts, usage and renewals. Part of the [Zion App Network](https://github.com/Zion-support/zion-app-network) by [Zion Tech Group](https://ziontechgroup.com/).
 
 - 🌐 Live page: https://ziontechgroup.com/revenue-leak-detector/
@@ -8,7 +16,7 @@
 - 🧰 All tools: https://ziontechgroup.com/tools/
 - 🕸️ Network hub: https://github.com/Zion-support/zion-app-network
 
-## What it does
+### Intended use
 Leak sources: unbilled usage, expired discounts, missed renewals, tier mismatches.
 
 Key capabilities:
